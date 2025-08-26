@@ -2,7 +2,7 @@ from fastapi import FastAPI, File, UploadFile, HTTPException
 from fastapi.responses import FileResponse, PlainTextResponse
 from sqlalchemy import exists
 import hashlib
-import db
+from . import db
 import os
 
 def compute_hash(data: bytes, algorithm="sha256") -> str:
