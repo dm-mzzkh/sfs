@@ -10,7 +10,7 @@ load_dotenv()
 PADDING = int(os.getenv("FILES_PADDING"))
 DATABASE_NAME = os.getenv("DATABASE_NAME")
 
-engine = create_engine(f"sqlite:///{DATABASE_NAME}.db")
+engine = create_engine(f"sqlite:///{DATABASE_NAME}")
 session = Session(bind=engine)
 
 class Base(DeclarativeBase): pass
