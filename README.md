@@ -10,8 +10,16 @@ FILES_PADDING="5"
 DATABASE_NAME="files.db"
 ```
 
-- [x]  get/post files
-- [x]  security from dublicats
-- [ ]  security, using tokens
-- [ ]  works in docker 
+Working mpv
+
+- [x] get/post files
+- [x] security from dublicats
+- [x] security, using tokens
+- [ ] https
+- [ ] works in docker
+
+- [ ] multiuser system
+- [ ] files ownhership, owner and groups, roles
+- [ ] archive
+- [ ] share link
 
