@@ -75,17 +75,7 @@ async def delete_file(filename: str, api_key: str = Depends(verify_api_key)):
 
 @app.get("/files/")
 async def get_list_of_files(api_key: str = Depends(verify_api_key)):
-    files = db.get_all_files()
-    return [
-        {
-            "id": f.id,
-            "name": f.name,
-            "content_type": f.content_type,
-            "size": f.size,
-            "hash": f.hash,
-        }
-        for f in files
-    ]
+    return db.get_all_files()
 
 @app.get("/healthchecker")
 async def healthchecker():
