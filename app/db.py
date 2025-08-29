@@ -69,9 +69,6 @@ def get_all_files():
     with Session(autoflush=False, bind=engine) as db:
         statement = select(File)
         files = db.scalars(statement).all()
-        print(files)
-        print(type(files))
-        print(type(files[0]))
         return [
             {
                 "url": get_url_from_id(f.id, f.extension),
