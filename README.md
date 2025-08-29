@@ -16,8 +16,6 @@ Working mpv
 - [x] security from dublicats
 - [x] security, using tokens
 - [x] works in docker
-
-
 - [ ] make it use ftp server
 - [ ] make it use db
 - [ ] multiuser system
