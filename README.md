@@ -15,9 +15,11 @@ Working mpv
 - [x] get/post files
 - [x] security from dublicats
 - [x] security, using tokens
-- [ ] https
-- [ ] works in docker
+- [x] works in docker
 
+
+- [ ] make it use ftp server
+- [ ] make it use db
 - [ ] multiuser system
 - [ ] files ownhership, owner and groups, roles
 - [ ] archive
