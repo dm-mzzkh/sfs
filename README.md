@@ -8,11 +8,10 @@ Working mpv
 - [x] security from dublicats
 - [x] security, using tokens
 - [x] works in docker
-- [ ] make it use ftp server
-- [ ] make it connect to db
+- [x] make it use ftp server
 - [ ] crypt files
+- [ ] make it connect to db
 - [ ] multiuser system
 - [ ] files ownhership, owner and groups, roles
 - [ ] archive
 - [ ] share link
-
