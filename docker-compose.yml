@@ -18,5 +18,5 @@ services:
       USERS: "sfs|MySecurePass123!|/home/sfs"
       ADDRESS: "ftp"
     volumes:
-      - /opt/sfs/files:/home/sfs
+      - /opt/sfs:/home/sfs
     restart: unless-stopped
